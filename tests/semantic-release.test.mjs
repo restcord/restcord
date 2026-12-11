@@ -37,7 +37,7 @@ const analysisConfig = {
 test('semantic-release publishes tags and GitHub releases', () => {
     assert.deepEqual(packageJson.release, releaseConfig);
     assert.equal(packageJson.engines.node, '>=24.10.0 <25');
-    assert.equal(packageJson.devDependencies['@openapitools/openapi-generator-cli'], '2.41.0');
+    assert.equal(packageJson.devDependencies['@openapitools/openapi-generator-cli'], '2.44.1');
     assert.match(packageJson.devDependencies['semantic-release'], /^\^25\./);
     assert.equal(packageJson.devDependencies['@semantic-release/commit-analyzer'], '^13.0.1');
     assert.match(workflow, /GITHUB_TOKEN: \$\{\{ github\.token \}\}/);
