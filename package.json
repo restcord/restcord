@@ -9,7 +9,7 @@
         "test": "node --test --test-isolation=none tests/semantic-release.test.mjs"
     },
     "devDependencies": {
-        "@openapitools/openapi-generator-cli": "2.41.0",
+        "@openapitools/openapi-generator-cli": "2.44.1",
         "@semantic-release/commit-analyzer": "^13.0.1",
         "semantic-release": "^25.0.0"
     },

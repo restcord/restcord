@@ -486,7 +486,7 @@ function assertGeneratorVersion(): void
 {
     $wrapper = __DIR__.'/../node_modules/@openapitools/openapi-generator-cli/package.json';
     $package = json_decode(readInputFile($wrapper), true, 512, JSON_THROW_ON_ERROR);
-    assertValue(($package['version'] ?? null) === '2.41.0', 'OpenAPI Generator wrapper must be version 2.41.0.');
+    assertValue(($package['version'] ?? null) === '2.44.1', 'OpenAPI Generator wrapper must be version 2.44.1.');
 
     $command = [__DIR__.'/../node_modules/.bin/openapi-generator-cli', 'version'];
     $process = proc_open($command, [1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pipes, __DIR__.'/..');
