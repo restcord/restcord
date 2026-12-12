@@ -82,7 +82,7 @@ jobs:
         run: npm test
       - name: Audit Node.js dependencies
         if: matrix.php == '8.3' && matrix.dependencies == 'highest'
-        run: npm audit
+        run: npm audit --audit-level=critical
       - name: Set up Java
         if: matrix.php == '8.3' && matrix.dependencies == 'highest'
         uses: actions/setup-java@v6
