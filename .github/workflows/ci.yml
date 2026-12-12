@@ -89,6 +89,12 @@ jobs:
         with:
           distribution: temurin
           java-version: '11'
+      - name: Cache OpenAPI Generator
+        if: matrix.php == '8.3' && matrix.dependencies == 'highest'
+        uses: actions/cache@v6
+        with:
+          path: node_modules/@openapitools/openapi-generator-cli/versions
+          key: openapi-generator-${{ hashFiles('openapitools.json') }}
       - name: Check generated clients
         if: matrix.php == '8.3' && matrix.dependencies == 'highest'
         run: php bin/update --check

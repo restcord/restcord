@@ -495,7 +495,8 @@ function assertGeneratorVersion(): void
     $stderr = stream_get_contents($pipes[2]);
     fclose($pipes[1]);
     fclose($pipes[2]);
-    assertValue(proc_close($process) === 0 && preg_match('/(?:^|\\R)7\\.25\\.0$/D', trim($stdout.$stderr)) === 1, 'OpenAPI Generator engine must be version 7.25.0.');
+    $output = trim($stdout.$stderr);
+    assertValue(proc_close($process) === 0 && preg_match('/(?:^|\\R)7\\.25\\.0$/D', $output) === 1, "OpenAPI Generator engine must be version 7.25.0. The wrapper printed:\n{$output}");
 }
 
 function runGenerator(string $input, string $output): void
