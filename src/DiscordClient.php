@@ -27,6 +27,27 @@ use RestCord\RateLimit\Provider\MemoryRateLimitProvider;
 use RestCord\RateLimit\Provider\RateLimitProviderInterface;
 use RestCord\RateLimit\RateLimiter;
 
+/**
+ * Category APIs, resolved lazily by __get().
+ *
+ * @property-read Generated\ApplicationsApi            $applications
+ * @property-read Generated\ChannelsApi                $channels
+ * @property-read Generated\GatewayApi                 $gateway
+ * @property-read Generated\GuildsApi                  $guilds
+ * @property-read Generated\InteractionsApi            $interactions
+ * @property-read Generated\InvitesApi                 $invites
+ * @property-read Generated\LobbiesApi                 $lobbies
+ * @property-read Generated\Oauth2Api                  $oauth2
+ * @property-read Generated\PartnerSdkApi              $partnerSdk
+ * @property-read Generated\SkusApi                    $skus
+ * @property-read Generated\SoundboardDefaultSoundsApi $soundboardDefaultSounds
+ * @property-read Generated\StageInstancesApi          $stageInstances
+ * @property-read Generated\StickerPacksApi            $stickerPacks
+ * @property-read Generated\StickersApi                $stickers
+ * @property-read Generated\UsersApi                   $users
+ * @property-read Generated\VoiceApi                   $voice
+ * @property-read Generated\WebhooksApi                $webhooks
+ */
 class DiscordClient
 {
     private array $categories = [];
